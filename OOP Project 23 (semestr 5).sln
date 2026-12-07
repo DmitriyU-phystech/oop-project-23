@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "OOP_inter", "OOP_inter\OOP_inter\OOP_inter.pyproj", "{62772D05-AF4B-4CCE-AEC1-910DFB161A71}"
+	ProjectSection(ProjectDependencies) = postProject
+		{C115A53B-C861-4A82-A035-63CBA520DE22} = {C115A53B-C861-4A82-A035-63CBA520DE22}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "OOP Project 23 (semestr 5)", "OOP Project 23 (semestr 5)\OOP Project 23 (semestr 5).vcxproj", "{63DE4368-101A-481D-84DA-A41D62D8EDCB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SensorModel", "SensorModel\SensorModel.vcxproj", "{C115A53B-C861-4A82-A035-63CBA520DE22}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62772D05-AF4B-4CCE-AEC1-910DFB161A71}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{62772D05-AF4B-4CCE-AEC1-910DFB161A71}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{62772D05-AF4B-4CCE-AEC1-910DFB161A71}.Release|x64.ActiveCfg = Release|Any CPU
+		{62772D05-AF4B-4CCE-AEC1-910DFB161A71}.Release|x86.ActiveCfg = Release|Any CPU
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Debug|x64.ActiveCfg = Debug|x64
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Debug|x64.Build.0 = Debug|x64
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Debug|x86.ActiveCfg = Debug|Win32
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Debug|x86.Build.0 = Debug|Win32
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Release|x64.ActiveCfg = Release|x64
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Release|x64.Build.0 = Release|x64
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Release|x86.ActiveCfg = Release|Win32
+		{63DE4368-101A-481D-84DA-A41D62D8EDCB}.Release|x86.Build.0 = Release|Win32
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Debug|x64.ActiveCfg = Debug|x64
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Debug|x64.Build.0 = Debug|x64
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Debug|x86.ActiveCfg = Debug|Win32
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Debug|x86.Build.0 = Debug|Win32
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Release|x64.ActiveCfg = Release|x64
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Release|x64.Build.0 = Release|x64
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Release|x86.ActiveCfg = Release|Win32
+		{C115A53B-C861-4A82-A035-63CBA520DE22}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6B5735BF-5489-4AB0-99E5-71D474107095}
+	EndGlobalSection
+EndGlobal
